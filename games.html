@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Home | Best of 2024</title>
+
+    <link rel="stylesheet" href="static/css/base.css/reset.css">
+    <link rel="stylesheet" href="static/css/base.css/settings.css">
+    <link rel="stylesheet" href="static/css/base.css/elements.css">
+    <link rel="stylesheet" href="static/css/base.css/main.css">
+    <link rel="stylesheet" href="static/css/card-components/game.css">
+    <link rel="stylesheet" href="static/css/card-components/button.css">
+    <link rel="stylesheet" href="static/css/base.css/responsiveness.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Mono:wght@400;500;700&family=Fira+Sans:ital,wght@0,400;0,500;1,400&display=swap"
+        rel="stylesheet">
+
+    <link rel="icon" type="image/svg" href="static/images/assets/favicon.svg">
+</head>
+
+
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html">
+                <h1>Best of 2024</h1>
+            </a>
+        </div>
+
+        <button class="theme-toggle" id="themeToggle">
+            <img src="static/images/icons/moon.svg" alt="Moon icon">
+        </button>
+
+        <button class="hamburger" id="hamburger">
+            <img src="static/images/icons/burger.svg" alt="Menu icon">
+        </button>
+
+        <nav id="nav" class="nav">
+            <ul>
+                <li>
+                    <a href="index.html">Intro</a>
+                    <a href="albums.html">Albums</a>
+                    <a href="films.html">Films</a>
+                    <a href="games.html">Games</a>
+                    <a href="series.html">Series</a>
+                    <a href="tijdloze.html" class="tijdloze-link">De Tijdloze</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <h2>
+                    <span>
+                        My favorite
+                    </span>
+                    <br>
+                    Games
+                </h2>
+            </div>
+        </section>
+
+        <section class="carousel-container">
+            <button class="carousel-nav prev">
+                <img src="static/images/icons/arrow-left.svg" alt="">
+            </button>
+
+            <button class="carousel-nav next">
+                <img src="static/images/icons/arrow-right.svg" alt="">
+            </button>
+            <div class="carousel-track" id="carouselTrack"></div>
+        </section>
+
+        <section class="games-blog">
+            <p class="intro">
+                2019 is the year that I properly got into sim racing.
+                After visiting a friend and trying his rig I was
+                convinced I wanted to spend some time exploring sim
+                racing. It is a ton of fun, and combined with an interest in F1 and rally, a lot of my leisure time
+                in
+                2019
+                had
+                just one theme: racing.
+            </p>
+
+            <p class="details">
+                Looking back at the blog posts on my blog about sim racing (1 ,2 ,3 ,4) I was clearly always going a
+                bit
+                deeper into sim racing. The past few weeks have been so busy with work that I haven't had much time
+                to
+                race.
+                I think I reached a point where I believe I need to put hundred of hours into it to improve just a
+                little
+                bit. For me, it's always been about the fun. Of course, being competitive is also fun. But I can't
+                justify
+                it to myself to spend hours and hours behind the sim rig to shave off a few seconds off a track
+                time. So
+                I
+                think in 2020 I am just going to race less, but focus on the parts that are fun to me: discovering
+                new
+                tracks, new cars, maybe some racing with friends.
+            </p>
+        </section>
+
+        <section class="honorable-mentions">
+            <div>
+                <h2>Honorable Mentions</h2>
+                <p class="details">
+                    Observation: I have a penchant for deep simulation games, but these can take hundreds of hours,
+                    so I
+                    kind
+                    of only got to play them a little bit. Still; I find these games are still nice, even if it's
+                    only
+                    for a
+                    few hours.
+                </p>
+            </div>
+
+            <div class="honorable-grid" id="honorableGrid">
+            </div>
+        </section>
+
+        <section class="menu-buttons">
+            <button class="previous-button">
+                <a href="movies.html">
+                    Previous: Movies
+                    <img src="static/images/icons/arrow-left.svg">
+                </a>
+            </button>
+
+            <button class="next-button">
+                <a href="series.html">
+                    Next: Series
+                    <img src="static/images/icons/arrow-right.svg">
+                </a>
+            </button>
+        </section>
+    </main>
+
+    <footer>
+        <div>
+            <p>
+                Dev by Serdar Karaman – ©
+                <a href="https://johanronsse.be/">
+                    Johan Ronsse 2024
+                </a>
+            </p>
+        </div>
+
+        <div class="social">
+            <p>
+                Follow me on
+            </p>
+            <a href="https://x.com/wolfr_2" target="_blank">
+                <img src="static/images/icons/x.svg">
+            </a>
+        </div>
+    </footer>
+
+    <script src="static/js/main.js"></script>
+    <script src="static/js/theme.js"></script>
+    <script src="static/js/games.js"></script>
+</body>
+
+</html>
